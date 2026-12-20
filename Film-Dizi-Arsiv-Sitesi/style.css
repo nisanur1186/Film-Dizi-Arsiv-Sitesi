@@ -1,0 +1,144 @@
+img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ededf0;
+    color: #2f2f35;
+    margin: 50px;
+    letter-spacing: -0.2px;
+}
+
+h1, hr, p {
+    text-align: center;
+}
+
+h1 {
+    color: #1a1a1e; 
+    font-size: 28px;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+hr {
+    border: 0;
+    height: 2px;
+    background: #c28897; 
+    margin-bottom: 30px;
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 2px;
+}
+
+a {
+    color: #a66375;
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid #c28897;
+    padding-bottom: 1px;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #1a1a1e;
+    border-color: #1a1a1e;
+}
+
+/*Tablo tasarımının olduğı kısım burada (index.php)*/
+table {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    border-bottom: 1px solid #e2e2e6;
+    padding: 14px 18px;
+    text-align: left;
+    color: #2f2f35;
+}
+
+th {
+    /*soft başlık zemini*/
+    background-color: #f3ecee; 
+    color: #6e424d;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+tr:nth-child(even) {
+    background-color: #f7f6f8;
+}
+
+/* Form Tasarımı (film_ekle.php) */
+form {
+    background-color: #ffffff;
+    padding: 35px;
+    border: 1px solid #e2e2e6;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border-radius: 8px;
+    color: #2f2f35;
+}
+
+input {
+    width: 100%;
+    padding: 11px 14px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border: 1px solid #cdd0d6;
+    background-color: #faf9fb;
+    color: #1a1a1e;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+input:focus {
+    border-color: #b57a8a;
+    outline: none;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(181, 122, 138, 0.15);
+}
+
+button {
+    /*gül kurusu buton rengi*/
+    background-color: #b57a8a; 
+    color: #ffffff;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    font-family: inherit;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #9d6574;
+}
+
+img {
+    width: 90px;
+    height: 135px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
